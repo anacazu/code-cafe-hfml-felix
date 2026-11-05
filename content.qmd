@@ -14,8 +14,12 @@ Discussion notes:
 
 Next goal: make a GitLab subgroup per research group and upload existing code there and start discussion on e-labbooks
 
-# Session 1 - Unofficial LabVIEW session, getting started
+# Unofficial LabVIEW Session 1 - Getting started
 
-I've put together some tips and tricks on how to get started with LabVIEW, and added feedback and questions from researchers. You can download it here <a href="assets/docs/LabVIEW Survival Checklist.pdf" target="_blank">LabVIEW Survival Checklist</a>
+I've put together some tips and tricks on how to get started with LabVIEW, and added feedback and questions from researchers. You can download it here <a href="assets/docs/LabVIEW_01_SurvivalChecklist.pdf" target="_blank">LabVIEW Survival Checklist</a>
+
+# Good practices Session 1 - Setting up a Git repository
+
+Here you can find a presentation and a step-by-step guide to set up your first Git repository with no previous knowledge: <a href="assets/docs/Git_01_Presentation.pdf" target="_blank">Git basics (presentation)</a>, <a href="assets/docs/Git_01_Guide.pdf" target="_blank">Git basics (guide)</a>
 
 ...
