@@ -17,7 +17,7 @@ listing:
 ---
 
 ::: {#hero}
-<i class="nf nf-md-duck"></i> Welcome to the [HFML-FELIX](https://www.hfml-felix.nl/) code [CAFE (Code Along Feel Empowered)](https://code-cafes-nl.github.io/cafe_playbook/). We gather to make our life easier by implementing software best practices. 
+<i class="nf nf-md-duck"></i> Welcome to the [HFML-FELIX](https://www.hfml-felix.nl/) code [CAFE (Code Along Feel Empowered)](https://code-cafes-nl.github.io/cafe_playbook/). Do you ever feel overwhelmed by your code, or would like to find out tips and tricks on how to use software more efficiently? There are best practices and software tools out there that can make your life easier, and you can learn about them with us. The approach is very practical: I understand that people might be too busy to start something new on their own, so my goal is to showcase specific things you can do during the time the CAFE lasts (~1 hour). I try to make it useful for as many people as possible, so I always start from very basic concepts and add some things for the more advanced users. So whether you've just started or already have some experience with research software, you're welcome!
 :::
 
 ## <i class="nf nf-md-calendar"></i> Events {style="border-bottom: none;"}
